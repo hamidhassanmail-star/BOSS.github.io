@@ -397,3 +397,46 @@ body{background:var(--stream-bg)!important;color:var(--stream-text)!important}
  .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
  .section{margin:46px auto!important}
 }
+
+
+/* THE BOSS — dark quest / journey theme tokens */
+:root {
+  --quest-bg: #000000;
+  --quest-panel: #19191c;
+  --quest-line: #353539;
+  --quest-purple: #bf5af2;
+  --quest-mint: #30d158;
+  --quest-ink: #f5f5f7;
+  --quest-muted: #aaaab2;
+  --motion-spring: cubic-bezier(.22, 1, .36, 1);
+  --motion-smooth: cubic-bezier(.4, 0, .2, 1);
+  --bg: #000000;
+  --bg-soft: #0b0b0e;
+  --panel: #151518;
+  --panel-2: #1c1c20;
+  --panel-3: #242429;
+  --text: #f5f5f7;
+  --muted: #8e8e93;
+  --line: rgba(255, 255, 255, .08);
+  --pink: #ff375f;
+  --orange: #ff9f0a;
+  --green: #30d158;
+  --blue: #0a84ff;
+  --purple: #bf5af2;
+  --cyan: #64d2ff;
+  --yellow: #ffd60a;
+  --radius: 28px;
+  --shadow: 0 20px 60px rgba(0, 0, 0, .35);
+}
+
+.streak-progress-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 2px 7px;
+  color: var(--quest-muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
